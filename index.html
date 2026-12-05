@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Issam Daoudi - Software Developer Portfolio</title>
+    <title>Issam Daoudi - Full-Stack Developer | REST APIs, Automation &amp; AI</title>
     <script>
       document.documentElement.classList.add("i18n-loading");
       // Safety net: never leave the page hidden if scripts fail
@@ -1208,6 +1208,21 @@
       .skill-dotnet {
         color: #512bd4;
       }
+      .skill-python {
+        color: #3776ab;
+      }
+      .skill-tailwind {
+        color: #06b6d4;
+      }
+      .skill-sqlserver {
+        color: #cc2927;
+      }
+      .skill-api {
+        color: #3b82f6;
+      }
+      .skill-ai {
+        color: #8b5cf6;
+      }
 
       @media (max-width: 768px) {
         .skills-grid {
@@ -1511,6 +1526,14 @@
 
       .language-item.visible .language-progress-bar[data-level="100"] {
         width: 100%;
+      }
+
+      .language-item.visible .language-progress-bar[data-level="95"] {
+        width: 95%;
+      }
+
+      .language-item.visible .language-progress-bar[data-level="90"] {
+        width: 90%;
       }
 
       .language-item.visible .language-progress-bar[data-level="85"] {
@@ -2507,33 +2530,34 @@
               </div>
               <h1><span class="hero-name-gradient">Issam Daoudi</span></h1>
               <p class="subtitle" data-translate="hero.title">
-                Software Engineer | Full-Stack Web Development
+                Full-Stack Developer — REST APIs, Automation &amp; AI
               </p>
               <p class="tagline" data-translate="hero.tagline">
-                Detail-oriented Software Engineer with a strong foundation in
-                Computer Science and hands-on experience building web and
-                desktop applications. Skilled in developing scalable solutions
-                using JavaScript, React.js, PHP, Laravel, Symfony, and MySQL,
-                with experience working in Agile environments and implementing
-                secure authentication systems.
+                Full-stack developer with a degree in Computer Science,
+                specialized in REST API design, databases (MySQL, SQL Server)
+                and automation workflows. Designed and built a multi-tenant SaaS
+                platform featuring an AI/NLP chatbot, Clean Architecture/DDD and
+                real-time functionality. Uses LLMs and AI tools daily (ChatGPT,
+                Claude, Cursor, GitHub Copilot) to deliver faster. Autonomous,
+                rigorous, and comfortable communicating in English and French.
               </p>
               <div class="status-block">
                 <span class="status-item"
                   ><i class="fas fa-briefcase"></i>
                   <span data-translate="hero.statusRole"
-                    >Open to web development opportunities</span
+                    >Open to Full-Stack, API &amp; AI opportunities</span
                   ></span
                 >
                 <span class="status-item"
                   ><i class="fas fa-map-marker-alt"></i>
                   <span data-translate="hero.statusLocation"
-                    >Morocco</span
+                    >Marrakech, Morocco • Remote</span
                   ></span
                 >
                 <span class="status-item"
                   ><i class="fas fa-code"></i>
                   <span data-translate="hero.statusStack"
-                    >React • Laravel • SQL</span
+                    >Laravel • React • Python • SQL • n8n</span
                   ></span
                 >
               </div>
@@ -2600,6 +2624,53 @@
       <div class="container">
         <h2 class="section-title" data-translate="projects.title">Projects</h2>
         <div class="projects-grid stagger-reveal">
+          <!-- Featured: Sayaraty Multi-Tenant SaaS (projectSayaraty) -->
+          <div class="project-card">
+            <div class="project-image">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <div class="project-content">
+              <h3
+                class="project-title"
+                data-translate="projects.sayaraty.title"
+              >
+                Sayaraty — Multi-Tenant SaaS Car Rental Platform
+              </h3>
+              <p
+                class="project-description"
+                data-translate="projects.sayaraty.desc"
+              >
+                Multi-tenant SaaS platform enabling car rental agencies to
+                manage vehicles, availability, and bookings with strict tenant
+                data isolation. Built with a Laravel 12 REST API (Clean
+                Architecture/DDD, Sanctum, Reverb), a Python AI/NLP chatbot
+                powered by Gemini API, and geolocation search using MySQL
+                spatial queries and Leaflet.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Laravel 12</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Gemini API</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Leaflet</span>
+                <span class="tech-tag">Reverb</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://sayaraty.site/"
+                  class="btn btn-demo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-rocket"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
           <!-- 0: Frontend Challenge (project0) -->
           <div class="project-card">
             <div class="project-image">
@@ -2767,8 +2838,9 @@
                 operations, during an internship at TOUIRS SARL.
               </p>
               <div class="tech-tags">
+                <span class="tech-tag">C#</span>
                 <span class="tech-tag">ADO.NET</span>
-                <span class="tech-tag">SQLServer</span>
+                <span class="tech-tag">SQL Server</span>
               </div>
               <div class="project-links">
                 <a
@@ -2871,8 +2943,64 @@
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
+              <h3 class="job-title" data-translate="experience.job0.title">
+                Freelance Full-Stack Developer - Sayaraty, multi-tenant SaaS car
+                rental platform
+              </h3>
+              <p class="company" data-translate="experience.job0.company">
+                Freelance, Remote
+              </p>
+              <p class="duration" data-translate="experience.job0.duration">
+                May 2026 - Present
+              </p>
+              <ul class="responsibilities">
+                <li data-translate="experience.job0.desc1">
+                  Designed and built a platform that lets multiple rental
+                  agencies manage their vehicles, availability and bookings,
+                  with data isolation between agencies (multi-tenant
+                  architecture).
+                </li>
+                <li data-translate="experience.job0.desc2">
+                  Developed the REST API (Laravel 12) following SOLID, Clean
+                  Architecture and DDD principles (services, repositories),
+                  secured with Sanctum and role-based access: administrator,
+                  agency owner, visitor.
+                </li>
+                <li data-translate="experience.job0.desc3">
+                  Integrated an AI/NLP chatbot (Python) combining an
+                  intent-analysis engine with the Gemini API (LLM) to
+                  automatically answer questions about prices, availability and
+                  vehicle locations.
+                </li>
+                <li data-translate="experience.job0.desc4">
+                  Implemented geolocation search (MySQL spatial queries,
+                  interactive Leaflet map) and real-time notifications (Laravel
+                  Reverb).
+                </li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">Laravel 12</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Zustand</span>
+                <span class="tech-tag">Axios</span>
+                <span class="tech-tag">Leaflet</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Gemini API</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Sanctum</span>
+                <span class="tech-tag">Reverb</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
               <h3 class="job-title" data-translate="experience.job1.title">
-                Full-Stack Developer - Final Year Internship
+                Full-Stack Developer - Final-Year Internship
               </h3>
               <p class="company" data-translate="experience.job1.company">
                 Ménara Holding, Marrakech
@@ -2882,25 +3010,25 @@
               </p>
               <ul class="responsibilities">
                 <li data-translate="experience.job1.desc1">
-                  Designed and developed as part of a team an internal web
-                  application for pallet management and tracking, currently used
-                  by the logistics team for daily operations.
+                  Designed the MySQL schema and queries of a pallet management
+                  application (Laravel, React.js), within an Agile Scrum team.
                 </li>
                 <li data-translate="experience.job1.desc2">
-                  Built the front-end with React.js and the back-end with
-                  Laravel and MySQL, connected via RESTful APIs.
+                  Secured application access through JWT authentication and
+                  fine-grained user permissions.
                 </li>
                 <li data-translate="experience.job1.desc3">
-                  Contributed to integration, testing (unit/functional), and
-                  production deployment using Docker.
+                  Diagnosed and fixed bugs through structured unit, integration
+                  and functional testing.
                 </li>
               </ul>
               <div class="tech-tags">
-                <span class="tech-tag">React.js</span>
                 <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">React.js</span>
                 <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">JWT</span>
                 <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Agile/Scrum</span>
                 <span class="tech-tag">Git/GitHub</span>
               </div>
             </div>
@@ -2913,24 +3041,25 @@
                 .NET Developer - Internship
               </h3>
               <p class="company" data-translate="experience.job3.company">
-                TOUIRS SARL
+                TOUIRS SARL, El Kelaâ des Sraghna
               </p>
               <p class="duration" data-translate="experience.job3.duration">
-                May 2023
+                May - June 2023
               </p>
               <ul class="responsibilities">
                 <li data-translate="experience.job3.desc1">
-                  Developed a desktop application for HR management and payroll
-                  calculation.
+                  Developed a desktop HR and payroll management application (C#,
+                  ADO.NET, Microsoft SQL Server).
                 </li>
                 <li data-translate="experience.job3.desc2">
-                  Implemented employee data management, CRUD operations, and
-                  automated salary computation.
+                  Designed and queried the underlying SQL Server database,
+                  automating payroll calculations.
                 </li>
               </ul>
               <div class="tech-tags">
-                <span class="tech-tag">C# (ADO.NET)</span>
-                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">ADO.NET</span>
+                <span class="tech-tag">Microsoft SQL Server</span>
               </div>
             </div>
           </div>
@@ -2939,28 +3068,23 @@
             <div class="timeline-dot"></div>
             <div class="timeline-content">
               <h3 class="job-title" data-translate="experience.job2.title">
-                Software Developer - Practical Training
+                Web Developer - Practical Internship
               </h3>
               <p class="company" data-translate="experience.job2.company">
-                Monark IT (Marrakech)
+                Monark IT, Marrakech
               </p>
               <p class="duration" data-translate="experience.job2.duration">
-                January 2019 - June 2019
+                January - June 2019
               </p>
               <ul class="responsibilities">
                 <li data-translate="experience.job2.desc1">
-                  Developed a comprehensive online platform for accounting and
-                  financial consulting, serving both businesses and individuals
-                  — enabling clients to manage accounting, submit tax documents,
-                  view financial reports, and receive personalized advice from
-                  qualified accountants.
+                  Optimized the queries and schema of the MySQL database of a
+                  web accounting and finance platform, improving report
+                  performance.
                 </li>
                 <li data-translate="experience.job2.desc2">
-                  Built modular, independently structured features including
-                  client records management, accounting entries, tax return
-                  handling, payroll management, invoicing, financial reporting
-                  dashboards, and secure document storage — with a focus on code
-                  optimization and proactive maintenance.
+                  Contributed to the reliability and protection of sensitive
+                  financial data within an Agile team.
                 </li>
               </ul>
               <div class="tech-tags">
@@ -2968,6 +3092,7 @@
                 <span class="tech-tag">MySQL</span>
                 <span class="tech-tag">React.js</span>
                 <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Agile</span>
                 <span class="tech-tag">Git/GitHub</span>
               </div>
             </div>
@@ -2983,20 +3108,36 @@
         <div class="skills-grid stagger-reveal">
           <!-- Primary Technologies -->
           <div class="skill-item">
-            <i class="fab fa-react skill-icon skill-react"></i>
-            <span class="skill-name">React.js</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-js-square skill-icon skill-javascript"></i>
-            <span class="skill-name">JavaScript</span>
+            <i class="fab fa-laravel skill-icon skill-laravel"></i>
+            <span class="skill-name">Laravel 12</span>
           </div>
           <div class="skill-item">
             <i class="fab fa-php skill-icon skill-php"></i>
             <span class="skill-name">PHP</span>
           </div>
           <div class="skill-item">
-            <i class="fab fa-laravel skill-icon skill-laravel"></i>
-            <span class="skill-name">Laravel</span>
+            <i class="fab fa-python skill-icon skill-python"></i>
+            <span class="skill-name">Python</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-react skill-icon skill-react"></i>
+            <span class="skill-name">React</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-js-square skill-icon skill-javascript"></i>
+            <span class="skill-name">JavaScript</span>
+          </div>
+          <div class="skill-item">
+            <svg
+              class="skill-icon skill-tailwind"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z"
+              />
+            </svg>
+            <span class="skill-name">Tailwind CSS</span>
           </div>
 
           <!-- Frontend Technologies -->
@@ -3008,19 +3149,15 @@
             <i class="fab fa-css3-alt skill-icon skill-css"></i>
             <span class="skill-name">CSS3</span>
           </div>
-          <div class="skill-item">
-            <i class="fab fa-bootstrap skill-icon skill-bootstrap"></i>
-            <span class="skill-name">Bootstrap</span>
-          </div>
 
-          <!-- Backend Technologies -->
+          <!-- Backend & APIs -->
           <div class="skill-item">
-            <i class="fab fa-node-js skill-icon skill-nodejs"></i>
-            <span class="skill-name">Node.js</span>
+            <i class="fas fa-plug skill-icon skill-api"></i>
+            <span class="skill-name">REST APIs</span>
           </div>
           <div class="skill-item">
-            <i class="fab fa-java skill-icon skill-java"></i>
-            <span class="skill-name">Java</span>
+            <i class="fas fa-code skill-icon skill-csharp"></i>
+            <span class="skill-name">C# / .NET</span>
           </div>
           <div class="skill-item">
             <svg
@@ -3041,19 +3178,15 @@
             <span class="skill-name">MySQL</span>
           </div>
           <div class="skill-item">
+            <i class="fas fa-server skill-icon skill-sqlserver"></i>
+            <span class="skill-name">SQL Server</span>
+          </div>
+          <div class="skill-item">
             <i class="fas fa-leaf skill-icon skill-mongodb"></i>
             <span class="skill-name">MongoDB</span>
           </div>
 
-          <!-- DevOps & Tools -->
-          <div class="skill-item">
-            <i class="fab fa-docker skill-icon skill-docker"></i>
-            <span class="skill-name">Docker</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-git-alt skill-icon skill-git"></i>
-            <span class="skill-name">Git</span>
-          </div>
+          <!-- Automation, AI & DevOps -->
           <div class="skill-item">
             <svg
               class="skill-icon skill-n8n"
@@ -3065,6 +3198,18 @@
               />
             </svg>
             <span class="skill-name">n8n</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-robot skill-icon skill-ai"></i>
+            <span class="skill-name">AI / LLMs</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-docker skill-icon skill-docker"></i>
+            <span class="skill-name">Docker</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-git-alt skill-icon skill-git"></i>
+            <span class="skill-name">Git</span>
           </div>
         </div>
       </div>
@@ -3465,10 +3610,10 @@
               <span
                 class="language-level"
                 data-translate="languages.english.level"
-                >Advanced</span
+                >Fluent</span
               >
               <div class="language-progress">
-                <div class="language-progress-bar" data-level="85"></div>
+                <div class="language-progress-bar" data-level="95"></div>
               </div>
             </div>
           </div>
@@ -3484,10 +3629,10 @@
               <span
                 class="language-level"
                 data-translate="languages.french.level"
-                >Intermediate</span
+                >Advanced</span
               >
               <div class="language-progress">
-                <div class="language-progress-bar" data-level="70"></div>
+                <div class="language-progress-bar" data-level="90"></div>
               </div>
             </div>
           </div>
@@ -3515,8 +3660,8 @@
           </div>
           <div class="contact-phone-section">
             <i class="fas fa-phone contact-icon"></i>
-            <a href="tel:+212659414931" class="contact-phone"
-              >+212 6 59 41 49 31</a
+            <a href="tel:+212645689509" class="contact-phone"
+              >+212 645 689 509</a
             >
           </div>
           <div class="social-links">
@@ -3568,39 +3713,51 @@
           "nav.languages": "Languages",
           "nav.projects": "Projects",
           "nav.contact": "Contact",
-          "hero.title": "Software Engineer | Full-Stack Web Development",
+          "hero.title": "Full-Stack Developer — REST APIs, Automation & AI",
           "hero.tagline":
-            "Detail-oriented Software Engineer with a strong foundation in Computer Science and hands-on experience building web and desktop applications. Skilled in developing scalable solutions using JavaScript, React.js, PHP, Laravel, Symfony, and MySQL, with experience working in Agile environments and implementing secure authentication systems.",
+            "Full-stack developer with a degree in Computer Science, specialized in REST API design, databases (MySQL, SQL Server) and automation workflows. Designed and built a multi-tenant SaaS platform featuring an AI/NLP chatbot, Clean Architecture/DDD and real-time functionality. Uses LLMs and AI tools daily (ChatGPT, Claude, Cursor, GitHub Copilot) to deliver faster. Autonomous, rigorous, and comfortable communicating in English and French.",
           "hero.downloadCV": "View CV",
           "hero.statusBadge": "Open to Work",
-          "hero.statusRole": "Open to web development opportunities",
-          "hero.statusLocation": "Morocco",
-          "hero.statusStack": "React • Laravel • SQL",
+          "hero.statusRole": "Open to Full-Stack, API & AI opportunities",
+          "hero.statusLocation": "Marrakech, Morocco • Remote",
+          "hero.statusStack": "Laravel • React • Python • SQL • n8n",
           "experience.title": "Experience",
+          "experience.job0.title":
+            "Freelance Full-Stack Developer - Sayaraty, multi-tenant SaaS car rental platform",
+          "experience.job0.company": "Freelance, Remote",
+          "experience.job0.duration": "May 2026 - Present",
+          "experience.job0.desc1":
+            "Designed and built a platform that lets multiple rental agencies manage their vehicles, availability and bookings, with data isolation between agencies (multi-tenant architecture).",
+          "experience.job0.desc2":
+            "Developed the REST API (Laravel 12) following SOLID, Clean Architecture and DDD principles (services, repositories), secured with Sanctum and role-based access: administrator, agency owner, visitor.",
+          "experience.job0.desc3":
+            "Integrated an AI/NLP chatbot (Python) combining an intent-analysis engine with the Gemini API (LLM) to automatically answer questions about prices, availability and vehicle locations.",
+          "experience.job0.desc4":
+            "Implemented geolocation search (MySQL spatial queries, interactive Leaflet map) and real-time notifications (Laravel Reverb).",
           "experience.job1.title":
-            "Full-Stack Developer - Final Year Internship",
+            "Full-Stack Developer - Final-Year Internship",
           "experience.job1.company": "Ménara Holding, Marrakech",
           "experience.job1.duration": "May 2025 - July 2025",
           "experience.job1.desc1":
-            "Designed and developed as part of a team an internal web application for pallet management and tracking, currently used by the logistics team for daily operations.",
+            "Designed the MySQL schema and queries of a pallet management application (Laravel, React.js), within an Agile Scrum team.",
           "experience.job1.desc2":
-            "Built the front-end with React.js and the back-end with Laravel and MySQL, connected via RESTful APIs.",
+            "Secured application access through JWT authentication and fine-grained user permissions.",
           "experience.job1.desc3":
-            "Contributed to integration, testing (unit/functional), and production deployment using Docker.",
-          "experience.job2.title": "Software Developer - Practical Training",
-          "experience.job2.company": "Monark IT (Marrakech)",
-          "experience.job2.duration": "January 2019 - June 2019",
+            "Diagnosed and fixed bugs through structured unit, integration and functional testing.",
+          "experience.job2.title": "Web Developer - Practical Internship",
+          "experience.job2.company": "Monark IT, Marrakech",
+          "experience.job2.duration": "January - June 2019",
           "experience.job2.desc1":
-            "Developed a comprehensive online platform for accounting and financial consulting, serving both businesses and individuals, enabling clients to manage accounting, submit tax documents, view financial reports, and receive personalized advice from qualified accountants.",
+            "Optimized the queries and schema of the MySQL database of a web accounting and finance platform, improving report performance.",
           "experience.job2.desc2":
-            "Built modular, independently structured features including client records management, accounting entries, tax return handling, payroll management, invoicing, financial reporting dashboards, and secure document storage with a focus on code optimization and proactive maintenance.",
+            "Contributed to the reliability and protection of sensitive financial data within an Agile team.",
           "experience.job3.title": ".NET Developer - Internship",
-          "experience.job3.company": "TOUIRS SARL",
-          "experience.job3.duration": "May 2023",
+          "experience.job3.company": "TOUIRS SARL, El Kelaâ des Sraghna",
+          "experience.job3.duration": "May - June 2023",
           "experience.job3.desc1":
-            "Developed a desktop application for HR management and payroll calculation.",
+            "Developed a desktop HR and payroll management application (C#, ADO.NET, Microsoft SQL Server).",
           "experience.job3.desc2":
-            "Implemented employee data management, CRUD operations, and automated salary computation.",
+            "Designed and queried the underlying SQL Server database, automating payroll calculations.",
           "education.title": "Education",
           "skills.title": "Skills",
           "education.degree1.title": "Bachelor's Degree in Computer Science",
@@ -3662,10 +3819,14 @@
           "languages.arabic.name": "Arabic",
           "languages.arabic.level": "Native",
           "languages.english.name": "English",
-          "languages.english.level": "Advanced",
+          "languages.english.level": "Fluent",
           "languages.french.name": "French",
-          "languages.french.level": "Intermediate",
+          "languages.french.level": "Advanced",
           "projects.title": "Projects",
+          "projects.sayaraty.title":
+            "Sayaraty — Multi-Tenant SaaS Car Rental Platform",
+          "projects.sayaraty.desc":
+            "Multi-tenant SaaS platform enabling car rental agencies to manage vehicles, availability, and bookings with strict tenant data isolation. Built with a Laravel 12 REST API (Clean Architecture/DDD, Sanctum, Reverb), a Python AI/NLP chatbot powered by Gemini API, and geolocation search using MySQL spatial queries and Leaflet.",
           "projects.project0.title": "Frontend Challenge - Pixel Perfect UI",
           "projects.project0.desc":
             "Personal project involving the transformation of a Figma mockup into a functional web application. Features include a pixel-perfect integration with React.js and Tailwind CSS, a reusable modular component structure, a fully responsive layout for all screens, and seamless deployment on Vercel.",
@@ -3697,38 +3858,52 @@
           "nav.languages": "Langues",
           "nav.projects": "Projets",
           "nav.contact": "Contact",
-          "hero.title": "Développeur Web | Développement Web Full-Stack",
+          "hero.title":
+            "Développeur Full-Stack — API REST, Automatisation & IA",
           "hero.tagline":
-            "Développeur web rigoureux avec une solide formation en informatique et une expérience concrète dans la création d'applications web et desktop. Compétent dans le développement de solutions évolutives avec JavaScript, React.js, PHP, Laravel, Symfony et MySQL, avec une expérience en environnements Agile et dans l'implémentation de systèmes d'authentification sécurisés.",
+            "Développeur full-stack diplômé en Informatique, spécialisé dans la conception d'API REST, de bases de données (MySQL, SQL Server) et de workflows d'automatisation (n8n). A conçu et développé une plateforme SaaS multi-tenant intégrant un chatbot IA/NLP, une architecture Clean/DDD et des fonctionnalités temps réel. Utilise au quotidien les LLM et outils d'IA (ChatGPT, Claude, Cursor, GitHub Copilot) pour livrer plus vite. Autonome, rigoureux, à l'aise pour échanger en français et en anglais.",
           "hero.downloadCV": "Voir CV",
-          "hero.statusBadge": "Open to Work",
-          "hero.statusRole": "Ouvert aux opportunités en développement web",
-          "hero.statusLocation": "Maroc",
-          "hero.statusStack": "React • Laravel • SQL",
+          "hero.statusBadge": "Disponible",
+          "hero.statusRole": "Ouvert aux opportunités Full-Stack, API & IA",
+          "hero.statusLocation": "Marrakech, Maroc • Remote",
+          "hero.statusStack": "Laravel • React • Python • SQL • n8n",
           "experience.title": "Expérience",
-          "experience.job1.title": "Développeur Full-Stack - Stage PFE",
+          "experience.job0.title":
+            "Développeur Full-Stack Freelance - Sayaraty, plateforme SaaS multi-tenant de location de voitures",
+          "experience.job0.company": "Freelance, À distance",
+          "experience.job0.duration": "Mai 2026 - Présent",
+          "experience.job0.desc1":
+            "Conçu et développé une plateforme permettant à plusieurs agences de gérer leurs véhicules, disponibilités et réservations, avec isolation des données entre agences (architecture multi-tenant).",
+          "experience.job0.desc2":
+            "Développé l'API REST (Laravel 12) selon les principes SOLID, Clean Architecture et DDD (services, repositories), sécurisée par Sanctum et une gestion des rôles : administrateur, propriétaire d'agence, visiteur.",
+          "experience.job0.desc3":
+            "Intégré un chatbot IA/NLP (Python) combinant un moteur d'analyse d'intention et l'API Gemini (LLM) pour répondre automatiquement aux questions sur les prix, la disponibilité et la localisation des véhicules.",
+          "experience.job0.desc4":
+            "Mis en place la recherche géolocalisée (requêtes spatiales MySQL, carte interactive Leaflet) et des notifications en temps réel (Laravel Reverb).",
+          "experience.job1.title":
+            "Développeur Full-Stack - Stage de fin d'études",
           "experience.job1.company": "Ménara Holding, Marrakech",
           "experience.job1.duration": "Mai 2025 - Juillet 2025",
           "experience.job1.desc1":
-            "Conception et développement en équipe d'une application web interne pour la gestion et le suivi des palettes, actuellement utilisée par l'équipe logistique pour la gestion quotidienne.",
+            "Conçu le schéma et les requêtes MySQL d'une application de gestion de palettes (Laravel, React.js), au sein d'une équipe Agile Scrum.",
           "experience.job1.desc2":
-            "Développement du front-end avec React.js et du back-end avec Laravel et MySQL, connectés via des APIs RESTful.",
+            "Sécurisé les accès applicatifs via authentification JWT et gestion fine des droits utilisateurs.",
           "experience.job1.desc3":
-            "Participation aux phases d'intégration, tests (unitaires/fonctionnels) et mise en production avec Docker.",
-          "experience.job2.title": "Développeur web - Formation Pratique",
-          "experience.job2.company": "Monark IT (Marrakech)",
-          "experience.job2.duration": "Janvier 2019 - Juin 2019",
+            "Diagnostiqué et corrigé des anomalies via des tests unitaires, d'intégration et fonctionnels structurés.",
+          "experience.job2.title": "Développeur Web - Stage pratique",
+          "experience.job2.company": "Monark IT, Marrakech",
+          "experience.job2.duration": "Janvier - Juin 2019",
           "experience.job2.desc1":
-            "Développement d'une plateforme en ligne complète dédiée à la comptabilité et au conseil financier, s'adressant aux entreprises et aux particuliers offrant la gestion comptable, la soumission de documents fiscaux, la consultation de rapports financiers et des conseils personnalisés d'experts-comptables qualifiés.",
+            "Optimisé les requêtes et le schéma de la base de données MySQL d'une plateforme web de comptabilité et de finance, améliorant la performance des rapports.",
           "experience.job2.desc2":
-            "Conception modulaire de fonctionnalités indépendantes : gestion des fiches clients, écritures comptables, déclarations fiscales, fiches de paie, facturation, rapports financiers personnalisés et stockage sécurisé des documents avec optimisation du code et maintenance proactive.",
-          "experience.job3.title": "Développeur .NET - Stage Fin de Formation",
-          "experience.job3.company": "TOUIRS SARL",
-          "experience.job3.duration": "Mai 2023",
+            "Contribué à la fiabilité et à la protection des données financières sensibles, au sein d'une équipe Agile.",
+          "experience.job3.title": "Développeur .NET - Stage",
+          "experience.job3.company": "TOUIRS SARL, El Kelaâ des Sraghna",
+          "experience.job3.duration": "Mai - Juin 2023",
           "experience.job3.desc1":
-            "Développement d'une application desktop pour la gestion RH et le calcul des salaires.",
+            "Développé une application desktop de gestion RH et paie (C#, ADO.NET, Microsoft SQL Server).",
           "experience.job3.desc2":
-            "Implémentation de la gestion des données employés, des opérations CRUD et du calcul automatisé des salaires.",
+            "Conçu et interrogé la base de données SQL Server sous-jacente, en automatisant les calculs de paie.",
           "education.title": "Éducation",
           "skills.title": "Compétences",
           "education.degree1.title": "Licence en Informatique",
@@ -3790,10 +3965,14 @@
           "languages.arabic.name": "Arabe",
           "languages.arabic.level": "Langue Maternelle",
           "languages.english.name": "Anglais",
-          "languages.english.level": "Avancé",
+          "languages.english.level": "Courant",
           "languages.french.name": "Français",
-          "languages.french.level": "Intermédiaire",
+          "languages.french.level": "Courant",
           "projects.title": "Projets",
+          "projects.sayaraty.title":
+            "Sayaraty — Plateforme SaaS Multi-Tenant de Location de Voitures",
+          "projects.sayaraty.desc":
+            "Plateforme SaaS multi-tenant permettant aux agences de location de gérer véhicules, disponibilités et réservations avec isolation stricte des données. Développée avec une API REST Laravel 12 (Clean Architecture/DDD, Sanctum, Reverb), un chatbot IA/NLP en Python avec l'API Gemini, et une recherche géolocalisée (requêtes spatiales MySQL, Leaflet).",
           "projects.project0.title": "Challenge Frontend - Pixel Perfect UI",
           "projects.project0.desc":
             "Projet personnel consistant à transformer une maquette Figma en une application web fonctionnelle. Au programme : intégration pixel-perfect avec React.js et Tailwind CSS, création de composants réutilisables de manière modulaire, mise en place d'un design responsive pour plusieurs tailles d'écran et déploiement sur Vercel.",
@@ -3816,7 +3995,7 @@
           "contact.title": "Travaillons Ensemble ?",
           "contact.text":
             "Toujours à la recherche de nouvelles opportunités et de projets passionnants, je serais ravi de mettre mes compétences à votre service. Si vous cherchez un développeur pour rejoindre votre équipe ou si vous avez un projet à réaliser, n'hésitez pas à me contacter !",
-          languageChanged: "Language changed to French",
+          languageChanged: "Langue changée en français",
         },
       };
 
@@ -3919,6 +4098,12 @@
           }
         });
 
+        // Update page title based on language
+        document.title =
+          lang === "fr"
+            ? "Issam Daoudi - Développeur Full-Stack | API REST, Automatisation & IA"
+            : "Issam Daoudi - Full-Stack Developer | REST APIs, Automation & AI";
+
         // Update CV download link based on language
         updateCVDownload(lang);
       }
@@ -3929,7 +4114,7 @@
         if (cvDownloadBtn) {
           switch (lang) {
             case "fr":
-              cvDownloadBtn.href = "Files/DAOUDI_Issam_CV.pdf";
+              cvDownloadBtn.href = "Files/Daoudi_Issam_CV.pdf";
               break;
             case "en":
             case "ar":
