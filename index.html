@@ -4,6 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Issam Daoudi - Software Developer Portfolio</title>
+    <script>
+      document.documentElement.classList.add("i18n-loading");
+      // Safety net: never leave the page hidden if scripts fail
+      setTimeout(function () {
+        document.documentElement.classList.remove("i18n-loading");
+      }, 2500);
+    </script>
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -27,6 +34,19 @@
     />
 
     <style>
+      /* Hide untranslated content until the saved language is applied */
+      html.i18n-loading body {
+        opacity: 0;
+      }
+
+      /* Hide untranslated content until the saved language is applied */
+      html.i18n-loading body {
+        opacity: 0;
+      }
+      body {
+        transition: opacity 0.2s ease;
+      }
+
       /* CSS Variables for Light/Dark Mode */
       :root {
         --bg-color: #f8f9fc;
@@ -107,7 +127,8 @@
         line-height: 1.7;
         transition:
           background-color 0.4s var(--ease-premium),
-          color 0.4s var(--ease-premium);
+          color 0.4s var(--ease-premium),
+          opacity 0.2s ease;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
         overflow-x: hidden;
@@ -3829,12 +3850,20 @@
       const languageOptions = document.querySelectorAll(".language-option");
 
       // Get saved language or default to French
-      let currentLang = localStorage.getItem("language") || "fr";
+      let currentLang = "fr";
+      try {
+        const savedLang = localStorage.getItem("language");
+        if (savedLang && translations[savedLang]) currentLang = savedLang;
+      } catch (err) {
+        /* localStorage unavailable: keep default */
+      }
 
       // Initialize language
       function initializeLanguage() {
         updateLanguageDisplay();
         translatePage(currentLang);
+        // Content is now in the right language: reveal the page (no flash)
+        document.documentElement.classList.remove("i18n-loading");
 
         // Update active language option
         languageOptions.forEach((option) => {
@@ -3855,8 +3884,18 @@
         document.documentElement.setAttribute("lang", currentLang);
       }
 
+      // Tagline typing control (declared before translatePage is ever called)
+      var taglineTypingId = 0;
+      function cancelTaglineTyping() {
+        taglineTypingId++;
+        const tl = document.querySelector(".hero .tagline");
+        if (tl) tl.style.minHeight = "";
+      }
+
       // Translate page content
       function translatePage(lang) {
+        // Cancel any running tagline typing so it can't overwrite new text
+        cancelTaglineTyping();
         const elements = document.querySelectorAll("[data-translate]");
         elements.forEach((element) => {
           const key = element.getAttribute("data-translate");
@@ -3917,7 +3956,11 @@
         option.addEventListener("click", (e) => {
           e.stopPropagation();
           currentLang = option.dataset.lang;
-          localStorage.setItem("language", currentLang);
+          try {
+            localStorage.setItem("language", currentLang);
+          } catch (err) {
+            /* ignore */
+          }
 
           // Update active state
           languageOptions.forEach((opt) => opt.classList.remove("active"));
@@ -4094,6 +4137,11 @@
       const mobileToggle = document.getElementById("mobileToggle");
       const navLinks = document.querySelector(".nav-links");
 
+      function closeMobileMenu() {
+        navLinks.classList.remove("active");
+        mobileToggle.classList.remove("active");
+      }
+
       mobileToggle.addEventListener("click", () => {
         navLinks.classList.toggle("active");
         mobileToggle.classList.toggle("active");
@@ -4102,10 +4150,52 @@
       // Close mobile menu when clicking on a link
       navLinks.addEventListener("click", (e) => {
         if (e.target.tagName === "A") {
-          navLinks.classList.remove("active");
-          mobileToggle.classList.remove("active");
+          closeMobileMenu();
         }
       });
+
+      // Close mobile menu when clicking or tapping outside of it
+      document.addEventListener("click", (e) => {
+        if (
+          navLinks.classList.contains("active") &&
+          !navLinks.contains(e.target) &&
+          !mobileToggle.contains(e.target)
+        ) {
+          closeMobileMenu();
+        }
+      });
+
+      let mobileMenuTouchStartX = 0;
+      let mobileMenuTouchStartY = 0;
+      document.addEventListener(
+        "touchstart",
+        (e) => {
+          if (navLinks.classList.contains("active") && e.touches.length === 1) {
+            mobileMenuTouchStartX = e.touches[0].clientX;
+            mobileMenuTouchStartY = e.touches[0].clientY;
+          }
+        },
+        { passive: true },
+      );
+
+      document.addEventListener(
+        "touchend",
+        (e) => {
+          if (
+            navLinks.classList.contains("active") &&
+            e.changedTouches.length === 1 &&
+            !navLinks.contains(e.target) &&
+            !mobileToggle.contains(e.target)
+          ) {
+            const dx = e.changedTouches[0].clientX - mobileMenuTouchStartX;
+            const dy = e.changedTouches[0].clientY - mobileMenuTouchStartY;
+            if (Math.hypot(dx, dy) < 10) {
+              closeMobileMenu();
+            }
+          }
+        },
+        { passive: true },
+      );
 
       // Smooth Scrolling for Navigation Links
       document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
@@ -4250,28 +4340,34 @@
         });
       })();
 
-      // Typing effect for hero tagline (optional enhancement)
+      // Typing effect for hero tagline (cancelled on language change)
       function typeWriter(element, text, speed = 50) {
+        const myId = ++taglineTypingId;
         let i = 0;
-        element.innerHTML = "";
+        // Reserve final height so the layout doesn't jump while typing
+        element.style.minHeight = element.offsetHeight + "px";
+        element.textContent = "";
 
         function type() {
+          if (myId !== taglineTypingId) return; // cancelled
           if (i < text.length) {
-            element.innerHTML += text.charAt(i);
+            element.textContent += text.charAt(i);
             i++;
             setTimeout(type, speed);
+          } else {
+            element.style.minHeight = "";
           }
         }
 
         type();
       }
 
-      // Initialize typing effect for tagline
+      // Initialize typing effect for tagline (uses current language text)
       window.addEventListener("load", () => {
         const tagline = document.querySelector(".hero .tagline");
-        const originalText = tagline.textContent;
-        if (originalText && !originalText.includes("[")) {
-          typeWriter(tagline, originalText, 30);
+        const text = translations[currentLang]["hero.tagline"];
+        if (tagline && text) {
+          typeWriter(tagline, text, 30);
         }
       });
 
